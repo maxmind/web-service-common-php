@@ -1,3 +1,7 @@
-/tests/ export-ignore
 /.* export-ignore
+/lychee.toml export-ignore
+/mise.lock export-ignore
+/mise.toml export-ignore
+/phpstan.neon export-ignore
 /phpunit.xml.dist export-ignore
+/tests/ export-ignore
